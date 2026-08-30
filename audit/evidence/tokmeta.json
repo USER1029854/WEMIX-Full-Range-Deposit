@@ -1,0 +1,186 @@
+{
+ "0xcbf49fd462b7cb5c2c8959afe086d4087912f549": {
+  "sym": "DSB",
+  "dec": 18
+ },
+ "0x765277eebeca2e31912c9946eae1021199b39c61": {
+  "sym": "ETH",
+  "dec": 18
+ },
+ "0x1babb9d9a013533fa48ba874580afd7bea9278ef": {
+  "sym": "VEL",
+  "dec": 18
+ },
+ "0xc72038982ec2e4eddd10a1fe6bec0102e5755fa9": {
+  "sym": "MET",
+  "dec": 18
+ },
+ "0x58083b54013631bacc0bbb6d4efa543fee1d9ce0": {
+  "sym": "FRC",
+  "dec": 18
+ },
+ "0x7136d2180b4d5c6154c7f7092e6ea59a724175ec": {
+  "sym": "GATOR",
+  "dec": 18
+ },
+ "0x8394077497ab5c3c66d76499d99d090f8786a9ec": {
+  "sym": "GATOR",
+  "dec": 18
+ },
+ "0x461d52769884ca6235b685ef2040f47d30c94eb5": {
+  "sym": "KLAY",
+  "dec": 18
+ },
+ "0x09c7ada689a77a230081ab5aadfa787ac711d4a8": {
+  "sym": "Valkyreum",
+  "dec": 18
+ },
+ "0x4a9a34aff473bb04d268eef367f5660449bb7247": {
+  "sym": "CROM",
+  "dec": 18
+ },
+ "0x2ec6fc5c495af0c439e17268d595286d5f897dd0": {
+  "sym": "WCD",
+  "dec": 18
+ },
+ "0xe6801928061cdbe32ac5ad0634427e140efd05f9": {
+  "sym": "KLEVA",
+  "dec": 18
+ },
+ "0x1cebee37787cf9e043c8c76650034eb9131e5fb2": {
+  "sym": "XQG",
+  "dec": 18
+ },
+ "0x0d01107f773a0754a3a4125d7b98e2ff707d7289": {
+  "sym": "WDR",
+  "dec": 18
+ },
+ "0xacd743e2c1b9e8c47826207d93443b150bcd1a9e": {
+  "sym": "METOD",
+  "dec": 18
+ },
+ "0xb5076e8799a07fb759b56f06d4180098ea7722a8": {
+  "sym": "BYLO",
+  "dec": 18
+ },
+ "0x770d9d14c4ae2f78dca810958c1d9b7ea4620289": {
+  "sym": "CROW",
+  "dec": 18
+ },
+ "0xa31a6c1e404025e4caf04c12865b94cdce6b6b15": {
+  "sym": "SBP",
+  "dec": 18
+ },
+ "0x2382b4c7006894058ecbd31f1a2ea43e36df6acc": {
+  "sym": "METOD",
+  "dec": 18
+ },
+ "0xe4c2b5db9de5da0a17ed7ec7176602ad99e52624": {
+  "sym": "oUSDC",
+  "dec": 6
+ },
+ "0xe3f5a90f9cb311505cd691a46596599aa1a0ad7d": {
+  "sym": "USDC",
+  "dec": 6
+ },
+ "0xc13f096504f0ffadd5cd9cbbc5bbd0ed55082f7b": {
+  "sym": "",
+  "dec": 18
+ },
+ "0x6df037db32acfacdc7bed42dfa5caa29e23fc958": {
+  "sym": "w.SBL",
+  "dec": 18
+ },
+ "0x2b58644b9f210ebb8fbf4c27066f9d1d97b03cbc": {
+  "sym": "wRFT",
+  "dec": 18
+ },
+ "0x8c48074bea4cf710f31452cc318a5f6eee01bba2": {
+  "sym": "DSB",
+  "dec": 18
+ },
+ "0xfdf066dc79b3f7ca4248963b1fd1fcb110f679ed": {
+  "sym": "NCC",
+  "dec": 18
+ },
+ "0x2c78f1b70ccf63cdee49f9233e9faa99d43aa07e": {
+  "sym": "WBTC",
+  "dec": 8
+ },
+ "0x117ead0787ef9e73503dea2b79479b06b981f297": {
+  "sym": "TTS",
+  "dec": 18
+ },
+ "0x5bb4a218cfaa191ba05c5f1036f2d4a1e04600e5": {
+  "sym": "Soul",
+  "dec": 18
+ },
+ "0x44bb111010dfffb3695f9a1b66aa879976199e7b": {
+  "sym": "USDC.e",
+  "dec": 6
+ },
+ "0xa649325aa7c5093d12d6f98eb4378deae68ce23f": {
+  "sym": "USDT",
+  "dec": 6
+ },
+ "0x01fa523dd8eeba87758a63f3b09a671d03dabb99": {
+  "sym": "DRACO",
+  "dec": 18
+ },
+ "0x531e6abe1ad0c8313ad7c8f7ad96b8e70c56164e": {
+  "sym": "dWEMIX",
+  "dec": 18
+ },
+ "0x8e81fcc2d4a3baa0ee9044e0d7e36f59c9bba9c1": {
+  "sym": "WEMIX$",
+  "dec": 18
+ },
+ "0xb51942b0f0eb4099a155a879515d2c01f11580ad": {
+  "sym": "ACE",
+  "dec": 18
+ },
+ "0xef0229ce1d207adaddf62a17399b05f0a6121c83": {
+  "sym": "ORANGE",
+  "dec": 18
+ },
+ "0x33561a648ef85bd0f8a31306e7c486593da54ccb": {
+  "sym": "MYRTLE",
+  "dec": 18
+ },
+ "0xcd47647d94ef20ff75d112820fd44ce218441712": {
+  "sym": "SUMMON",
+  "dec": 18
+ },
+ "0xefc474e70dc57fa3c94bd614721a333ef71aa462": {
+  "sym": "CAPTO",
+  "dec": 18
+ },
+ "0x169a3756994640608dc9dfa49c2c87c799d47ad2": {
+  "sym": "WOT",
+  "dec": 18
+ },
+ "0x9b377bd7db130e8bd2f3641e0e161cb613da93de": {
+  "sym": "stWEMIX",
+  "dec": 18
+ },
+ "0x7d72b22a74a216af4a002a1095c8c707d6ec1c5f": {
+  "sym": "WWEMIX",
+  "dec": 18
+ },
+ "0xa2615bb7b8f7b8a00fafdefdf601bd4b7d080e23": {
+  "sym": "HYDRA",
+  "dec": 18
+ },
+ "0xbd11f630b0ba8d944dab0d1fed6ad4fc41a619aa": {
+  "sym": "REFLECT",
+  "dec": 18
+ },
+ "0x70f1f317697337d297f5338d3dd72a6c4c51bde1": {
+  "sym": "TIPO",
+  "dec": 18
+ },
+ "0xc1be9a4d5d45beeacae296a7bd5fadbfc14602c4": {
+  "sym": "BNB",
+  "dec": 18
+ }
+}

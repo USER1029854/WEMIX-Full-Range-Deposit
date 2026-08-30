@@ -1,0 +1,8 @@
+Outsider mint(attacker,1e24) simulated from 0x..DeaDBeef @ block 121821051 (eth_call):
+CROW  0x770d9d14c4ae2f78dca810958c1d9b7ea4620289  -> revert "NightCrow: sender has not the role"
+CROM  0x4a9a34aff473bb04d268eef367f5660449bb7247  -> revert "GameTokenBurnable: msg sender can't mint"
+HYDRA 0xa2615bb7b8f7b8a00fafdefdf601bd4b7d080e23  -> revert "Mir4Hydra: invalid minter"
+DSB   0xcbf49fd462b7cb5c2c8959afe086d4087912f549  -> revert "GameToken: msg sender can't mint"
+DRACO 0x01fa523dd8eeba87758a63f3b09a671d03dabb99  -> no mint selector (fixed supply)
+WWEMIX 0x7d72b22a74a216af4a002a1095c8c707d6ec1c5f -> no mint selector (deposit-wrapper)
+WEMIX$ 0x8e81fcc2d4a3baa0ee9044e0d7e36f59c9bba9c1 -> mint reverts "WEMIX$: Address does not exist" for random AND owner (needs registered pool)

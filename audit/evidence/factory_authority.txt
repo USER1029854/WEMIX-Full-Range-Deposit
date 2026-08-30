@@ -1,0 +1,5 @@
+factory owner/feeToSetter/feeTo/breaker/breakerSetter @121821051:
+owner=0x2c405F711F4Ad96555Bc764D62c2919Be8f1A98e (EOA codesize 0)
+feeToSetter=0x1d029F02fe00e1E21818c482CAF7BA9fAdC65080; feeTo=0x0fBe2fabD93B3aFBC8Cc6663c8882329da2BdA85
+breaker=breakerSetter=0x95FbC6ca0467a2d4AA1d728B68B9D02034479634 (EOA)
+addToWhitelist(attacker) FROM attacker -> revert 'Ownable: caller is not the owner'

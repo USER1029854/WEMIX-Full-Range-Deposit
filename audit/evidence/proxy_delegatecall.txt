@@ -1,0 +1,2 @@
+EIP-1967 impl/admin slots empty on FACTORY,ROUTER,PAIR1,PAIR55,WEMIXD.
+Opcode-accurate DELEGATECALL scan on PAIR1: 0 real sites (0xf4 only inside PUSH data).

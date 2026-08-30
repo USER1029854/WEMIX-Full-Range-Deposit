@@ -1,0 +1,4 @@
+WEMIX$ 0x8e81.. mint(attacker,1e24):
+  FROM 0x..DeaDBeef -> revert 'WEMIX$: Address does not exist.'
+  FROM owner 0x7a90..8e4d -> revert 'WEMIX$: Address does not exist.'  (owner is NOT a pool; mint needs registered pool)
+isWhitelist(owner)=false isWhitelist(attacker)=false

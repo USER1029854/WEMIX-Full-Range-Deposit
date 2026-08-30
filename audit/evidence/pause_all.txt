@@ -1,0 +1,2 @@
+paused()==true only for pairs [1,6,47] of 58 at pin AND at head 121823643.
+pair1=WWEMIX/WEMIX$, pair6=TIPO/WEMIX$, pair47=CROW/WEMIX$ (the WEMIX$<->real bridges).

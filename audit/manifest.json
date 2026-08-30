@@ -1,0 +1,18 @@
+{
+  "pin": {"chain":"WEMIX3.0","chainId":1111,"block":121821051,"rpc":"https://api.wemix.com","head_reread":121823643},
+  "claims": {
+    "TARGET=Weswap V2 DEX (factory 0xe1F3..664A, 58 pairs, router 0x80a5..2665)": {"tag":"deployment","files":["evidence/pairs.json","decompile/FACTORY.bin","decompile/ROUTER/abi.json","PINNED.md"]},
+    "EXIT-1 swap K-preserving (permissionless, no whitelist gate)": {"tag":"deployment","files":["fork/test/Invariants.t.sol","fork/test/Probe.t.sol"]},
+    "EXIT-2/3 LP mint/burn deposit-backed, no profit": {"tag":"deployment","files":["fork/test/Invariants.t.sol"]},
+    "EXIT-4/5 skim/sync leak nothing (even paused)": {"tag":"deployment","files":["fork/test/Probe.t.sol","fork/test/PausedLeak.t.sol"]},
+    "GUARD-1..3 K/backing/reentrancy+flash hold": {"tag":"deployment","files":["fork/test/FlashPause.t.sol","fork/test/Invariants.t.sol"]},
+    "Pairs non-proxy, 0 real DELEGATECALL, no admin reserve-move": {"tag":"deployment","files":["evidence/proxy_delegatecall.txt","decompile/PAIR/decompiled.sol"]},
+    "EXIT-8 factory admin owner-gated, cannot drain reserves": {"tag":"deployment","files":["evidence/factory_authority.txt","decompile/PAIR/abi.json"]},
+    "EXIT-9 WEMIX$ mint not outsider-reachable (reverts random+owner)": {"tag":"deployment","files":["evidence/wemixd_mint_sim.txt","decompile/WEMIXD/abi.json"]},
+    "GUARD-8 USDC.e-paired game tokens mint role-gated": {"tag":"deployment","files":["evidence/altcoin_mint.txt"]},
+    "ANOM-2 only pairs 1,6,47 paused; WEMIX$<->real bridges paused": {"tag":"deployment","files":["evidence/head_reread.json","evidence/pause_all.txt"]},
+    "NUM-7 USDC.e held @head = 586,876.86": {"tag":"deployment","files":["evidence/head_reread.json"]},
+    "CONTEXT: wemix.fi-lend WEMIX$ unauthorized-mint hack 2026-07-26": {"tag":"reference","files":["evidence/hack_notes.md"]},
+    "LEAD: DefiLlama attributes TVL via wemix-fi uniswapV2 registry": {"tag":"reference","files":["evidence/defillama_protocol.json"]}
+  }
+}
